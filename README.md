@@ -1,6 +1,6 @@
-![Cabecera](../../../assets/cabecera_rag.png)
+![Cabecera](./assets/cabecera_rag.png)
 
-# Proyecto ejemplo: búsqueda semántica con RAG (ingesta + chunking + embeddings + ChromaDB + retrieval)
+# Proyecto ejemplo: RAG. Retrieval y búsqueda semántica
 
 Pipeline **acumulativo** de RAG: documentos → chunks → embeddings → ChromaDB → retrieval.
 
